@@ -1,0 +1,18 @@
+
+
+.container {
+  place-items: center;
+  padding-top: 5px;
+  padding-bottom: px;
+}
+h1 {
+  color: green;
+  font-size: 50px;
+}
+
+.pap{
+  font-weight: bold;
+  font-size: 30px;
+  margin: 0;
+  padding: 0;
+}
